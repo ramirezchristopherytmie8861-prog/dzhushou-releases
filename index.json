@@ -1,1 +1,15 @@
-{}
+{
+  "generatedAt": "2026-12-04T04:30:45Z",
+  "products": [
+    {
+      "channels": [
+        "beta",
+        "stable"
+      ],
+      "id": "dzhushou",
+      "manifestPath": "products/dzhushou/{channel}.json",
+      "name": "D助手"
+    }
+  ],
+  "schemaVersion": 2
+}
