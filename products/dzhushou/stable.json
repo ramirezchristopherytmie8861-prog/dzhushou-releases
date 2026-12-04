@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "productId": "dzhushou",
   "channel": "stable",
-  "revision": 22,
-  "generatedAt": "2026-11-16T15:22:09Z",
+  "revision": 23,
+  "generatedAt": "2026-12-04T04:30:48Z",
   "enabled": true,
   "latestVersion": "1.9.6",
   "build": 1,
@@ -28,7 +28,11 @@
         "https://gh-proxy.com/https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
         "https://ghfast.top/https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
         "https://ghproxy.net/https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
-        "https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe"
+        "https://gh-proxy.com/https://github.com/ramirezchristopherytmie8861-prog/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
+        "https://ghfast.top/https://github.com/ramirezchristopherytmie8861-prog/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
+        "https://ghproxy.net/https://github.com/ramirezchristopherytmie8861-prog/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
+        "https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
+        "https://github.com/ramirezchristopherytmie8861-prog/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe"
       ]
     }
   },
@@ -38,5 +42,17 @@
     "message": "关于 D助手 近期版本更新较频繁的说明\n各位用户：\n近期 D助手 更新比较频繁，给大家带来了不便，在此说明一下。\n这几次更新主要做了三件事： 一是新增 B站、快手、头条、小红书，加上原有的抖音，现在一个软件可以做五个 App； 二是新增金手指平台，并优化了各接单平台的接口； 三是修复了点赞等问题。\n\n为了让大家都用上正常的版本，部分版本设成了强制更新，打开软件后按提示点更新即可。如果点赞还有问题，请先确认已经升到最新版本。\n后续我们会尽量把改动合并发布，减少更新次数。感谢大家的理解和支持。",
     "startsAt": "",
     "endsAt": ""
-  }
+  },
+  "integrityHashes": {
+    "1.8.0": "7910559f4fcd570f7650b6b1d9ac7fe2e187bf9a2159e79d7352a33b35bb9677",
+    "1.9.0": "7b4db80bfb76306d419409c37b2ae0add64f0a021c82c3edc01bd74f70ede8cc",
+    "1.9.1": "32b15dcedef21822c9e4c0a6972b597731ac9eaee58f39fcc55a4047bc6e71ce",
+    "1.9.2": "59e3c494bec2e5deb59b1ea0e50ce8324ca5da4659a1d0318225bef021090357",
+    "1.9.3": "28b5056c9fb01c0171a4362fd6b8ad0cb5fb290884fe97861801c7178d913b8c",
+    "1.9.4": "4fd1f53464f89800ee8bd46499219d983163afccd9395081d9d47fa1a3db58e4",
+    "1.9.5": "47feda2c871424841fa8f7aefa5e1f9bcf47c866bc6d53a6891aa5f23e40a708",
+    "1.9.6": "bcde1685c106c402d792279f12fc4cebbca4a1a1211a9597c63d6fcc0ccb34b7"
+  },
+  "integrityEnforce": false,
+  "silent": false
 }
