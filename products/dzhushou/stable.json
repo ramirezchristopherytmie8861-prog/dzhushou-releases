@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 2,
+  "productId": "dzhushou",
+  "channel": "stable",
+  "revision": 22,
+  "generatedAt": "2026-11-16T15:22:09Z",
+  "enabled": true,
+  "latestVersion": "1.9.6",
+  "build": 1,
+  "minimumVersion": "",
+  "blockedVersions": [],
+  "allowDowngrade": false,
+  "force": true,
+  "forceAfter": "",
+  "rolloutPercent": 100,
+  "rolloutSalt": "1.9.6",
+  "recheckIntervalMinutes": 240,
+  "publishedAt": "2026-11-16T14:42:12Z",
+  "title": "新增多个 App，修复抖音点赞",
+  "notes": "1. 新增 B站、快手、头条、小红书\n2. 修复抖音点赞等问题，如果点赞有问题请更新\n3. 优化平台接口",
+  "releasePageUrl": "https://github.com/lindaehuhq/dzhushou-releases/releases/tag/v1.9.6",
+  "assets": {
+    "windows-amd64": {
+      "fileName": "dzhushou-1.9.6-windows-amd64.exe",
+      "size": 8096800,
+      "sha256": "bcde1685c106c402d792279f12fc4cebbca4a1a1211a9597c63d6fcc0ccb34b7",
+      "downloadUrls": [
+        "https://gh-proxy.com/https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
+        "https://ghfast.top/https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
+        "https://ghproxy.net/https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe",
+        "https://github.com/lindaehuhq/dzhushou-releases/releases/download/v1.9.6/dzhushou-1.9.6-windows-amd64.exe"
+      ]
+    }
+  },
+  "announcement": {
+    "enabled": true,
+    "id": "ea0363464c2a",
+    "message": "关于 D助手 近期版本更新较频繁的说明\n各位用户：\n近期 D助手 更新比较频繁，给大家带来了不便，在此说明一下。\n这几次更新主要做了三件事： 一是新增 B站、快手、头条、小红书，加上原有的抖音，现在一个软件可以做五个 App； 二是新增金手指平台，并优化了各接单平台的接口； 三是修复了点赞等问题。\n\n为了让大家都用上正常的版本，部分版本设成了强制更新，打开软件后按提示点更新即可。如果点赞还有问题，请先确认已经升到最新版本。\n后续我们会尽量把改动合并发布，减少更新次数。感谢大家的理解和支持。",
+    "startsAt": "",
+    "endsAt": ""
+  }
+}
