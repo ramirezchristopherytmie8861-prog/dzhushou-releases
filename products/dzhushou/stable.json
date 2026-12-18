@@ -2,8 +2,8 @@
   "schemaVersion": 2,
   "productId": "dzhushou",
   "channel": "stable",
-  "revision": 25,
-  "generatedAt": "2026-12-16T08:22:22Z",
+  "revision": 26,
+  "generatedAt": "2026-12-18T12:28:08Z",
   "enabled": true,
   "latestVersion": "1.9.6",
   "build": 1,
@@ -59,6 +59,7 @@
     "startsAt": "",
     "endsAt": ""
   },
+  "ext": "0MCpaCON38Y3zQDr6RPtTlzeAs3nl7kvcxl6S8fMAY2t+T2PvLldLZgfaNO4bqbsHXaiYGF8rFyo8ADVBo2umAazcSYUNELyBLoRiMhnh9Z/3nlP/rHDt8+f1c8uRglW8YLlIP55DK/atPRlL0ZswcSfaaZ8t4CeL8ld1m6u4l4DpwOd2pqkkm/+MHuOt7h8H0Rdmo8GVAPdiI5+s5U1F+/XXM5dcFEykvupw+ioJ6JeNcTFARZGbBSWeK9B5rih3cp3IlVl7I54HvsROvG/Ta6KB7NqsIDaf5d7pjrG0eA4Ic3F+B10Wi1ZBnFEJaFp1aZOLx8BXkR2jAYqcdLfD8pBV4d5EWUasuNEemEluW9ZVxQwGm5WWq6lb0y2UhG5bEN35AmQsSIulXGBWWqoFxWYGP+EbdDT5D6cEiKzwQKZFb/ghj9DooT8gu0AzGRR4VzyvwCGU+9gkzmQO5Lp/6G5FzkttkJ9HDENdzHFaw==",
   "integrityHashes": {
     "1.8.0": "7910559f4fcd570f7650b6b1d9ac7fe2e187bf9a2159e79d7352a33b35bb9677",
     "1.9.0": "7b4db80bfb76306d419409c37b2ae0add64f0a021c82c3edc01bd74f70ede8cc",
